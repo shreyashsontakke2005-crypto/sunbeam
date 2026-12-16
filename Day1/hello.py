@@ -1,1 +1,1 @@
-printprintf("Hello")
+print("HELLO!")
