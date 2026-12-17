@@ -1,3 +1,5 @@
+#5] Write a Python function to find the maximum of three numbers.
+
 def max(): 
     n1=int(input("Enter numbers 1 :"))
     n2=int(input("Enter numbers 2 :"))
