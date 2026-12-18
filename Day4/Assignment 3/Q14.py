@@ -9,4 +9,3 @@ def reverse(n):
     return reverse
 num=int(input("Enter number : "))
 print(f"Reverse number is : {reverse(num)}")
-    
